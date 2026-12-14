@@ -360,6 +360,13 @@
   ],
   "articles": [
     {
+      "title": "AI Is Making Developers Faster. But Is It Making Us Better Engineers?",
+      "url": "https://medium.com/@idrisniyi94/ai-is-making-developers-faster-but-is-it-making-us-better-engineers-b31937e57710",
+      "date": "2026-12-13",
+      "summary": "Why I built an open-source AI coding assistant that prioritizes developer competency alongside productivity.",
+      "source": "Medium"
+    },
+    {
       "title": "I Built an AI DevOps Engineer That Cannot Be Trusted, On Purpose",
       "url": "https://medium.com/@idrisniyi94/i-built-an-ai-devops-engineer-that-cannot-be-trusted-on-purpose-7225df869742",
       "date": "2026-09-06",
@@ -392,13 +399,6 @@
       "url": "https://medium.com/@idrisniyi94/just-launched-my-new-ai-powered-career-tool-2f8c61c940fc",
       "date": "2026-02-22",
       "summary": "",
-      "source": "Medium"
-    },
-    {
-      "title": "Streamlining S3 Bucket Access with S3 Browser Application",
-      "url": "https://medium.com/@idrisniyi94/streamlining-s3-bucket-access-with-s3-browser-application-f9bc6f975c00",
-      "date": "2026-02-18",
-      "summary": "Problem Statement",
       "source": "Medium"
     }
   ]
